@@ -1,0 +1,33 @@
+# Maven
+target/
+
+# TestNG Reports
+test-output/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Java
+*.class
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IntelliJ (if opened in IntelliJ later)
+.idea/
+*.iml
+
+# VS Code (optional)
+.vscode/
+
+# Selenium Screenshots (if you create a screenshots folder)
+Screenshots/
+
+# Extent Reports (if you add them later)
+ExtentReports/
